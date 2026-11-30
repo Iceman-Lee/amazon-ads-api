@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Amazon SP-API &amp; Ads API Integration</title>
+<meta name="description" content="Privacy policy for an internal Amazon Selling Partner API (SP-API) and Amazon Ads API integration.">
+<!--
+  ============================================================
+  部署前只需改页面底部 ORG 配置里的四项：
+    company   公司/主体名称
+    email     隐私事务联系邮箱
+    app       LWA 应用名称
+    effective 生效日期
+  改完直接推到 GitHub Pages 即可。
+  ============================================================
+-->
+<style>
+  :root {
+    --ink: #1c1c1e;
+    --muted: #5c5f66;
+    --line: #e3e4e6;
+    --accent: #0b4f8a;
+    --bg: #ffffff;
+    --soft: #f7f8f9;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+      "Hiragino Sans GB", "Microsoft YaHei", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.75;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+
+  .topbar { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+  .brand { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 28px; line-height: 1.3; margin: 10px 0 6px; font-weight: 600; letter-spacing: -0.01em; }
+  .meta { color: var(--muted); font-size: 13px; margin: 0 0 4px; }
+  .divider { height: 1px; background: var(--line); margin: 28px 0 32px; }
+
+  .switch { display: flex; gap: 4px; flex: 0 0 auto; padding-top: 4px; }
+  .switch button {
+    font: inherit; font-size: 12px; line-height: 1;
+    padding: 7px 12px; border: 1px solid var(--line); background: #fff;
+    color: var(--muted); border-radius: 6px; cursor: pointer;
+  }
+  .switch button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+  h2 { font-size: 16px; font-weight: 600; margin: 34px 0 8px; letter-spacing: -0.005em; }
+  h2 .n { color: var(--muted); font-weight: 500; margin-right: 8px; }
+  h3 { font-size: 14px; font-weight: 600; margin: 20px 0 6px; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 14px; padding-left: 20px; }
+  li { margin: 0 0 6px; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(11,79,138,.28); }
+  a:hover { border-bottom-color: var(--accent); }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 12.5px; background: var(--soft); padding: 1px 5px; border-radius: 4px;
+  }
+
+  .note {
+    background: var(--soft);
+    border-left: 3px solid var(--accent);
+    padding: 14px 18px;
+    margin: 20px 0 24px;
+    font-size: 14px;
+    color: #33363b;
+  }
+  .note p:last-child { margin-bottom: 0; }
+
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 18px; font-size: 14px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 600; font-size: 13px; color: var(--muted); background: var(--soft); }
+  td:first-child { width: 34%; font-weight: 500; }
+
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+  [hidden] { display: none !important; }
+
+  @media (max-width: 560px) {
+    .wrap { padding: 36px 18px 60px; }
+    h1 { font-size: 23px; }
+    .topbar { flex-direction: column; }
+    td:first-child { width: 42%; }
+  }
+  @media print {
+    .switch { display: none; }
+    .wrap { max-width: none; padding: 0; }
+    a { color: var(--ink); border-bottom: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div>
+      <div class="brand">Amazon API Integration</div>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Application: <span data-cfg="app">amazon-ads-mcp</span></p>
+      <p class="meta">Effective date: <span data-cfg="effective">2026-11-30</span> · Last updated: <span data-cfg="effective">2026-11-30</span></p>
+    </div>
+    <div class="switch" role="group" aria-label="Language">
+      <button type="button" id="btn-en" aria-pressed="true">English</button>
+      <button type="button" id="btn-zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <div id="lang-en">
+
+    <div class="note">
+      <p><strong>Summary.</strong> This Integration is used by <span data-cfg="company">Your Company Name</span> to access <em>our own</em> Amazon seller and advertising accounts. It is not a public or commercial application, we do not access any other seller's data, and we never sell or share Amazon data.</p>
+    </div>
+
+    <h2><span class="n">1.</span>Who we are</h2>
+    <p>This Privacy Policy describes how <span data-cfg="company">Your Company Name</span> ("we", "us", "our") collects, uses, stores and protects information obtained through our integration with Amazon's Selling Partner API ("SP-API") and Amazon Ads API ("Ads API"), together referred to as "the Integration".</p>
+    <p>The Integration is operated through a Login with Amazon ("LWA") application named <code data-cfg="app">amazon-ads-mcp</code> and is used exclusively for our own Amazon business operations.</p>
+
+    <h2><span class="n">2.</span>Scope and intended use</h2>
+    <p>The Integration is an internal tool. It is not distributed, licensed, resold, or made available to any third party, and it does not act as a service provider on behalf of other sellers or advertisers. We only authorize accounts that we own or directly control.</p>
+
+    <h2><span class="n">3.</span>Information we access</h2>
+    <p>We access only the data necessary to operate and analyse our own Amazon business. Depending on the API scopes granted by the account owner, this may include:</p>
+
+    <h3>Through the Selling Partner API</h3>
+    <ul>
+      <li>Order, shipment and return records</li>
+      <li>Inventory levels, inbound shipments and FBA stock data</li>
+      <li>Product listings, catalog attributes and pricing</li>
+      <li>Settlement, fee and reimbursement reports</li>
+    </ul>
+
+    <h3>Through the Amazon Ads API</h3>
+    <ul>
+      <li>Campaign, ad group, keyword and product-targeting configuration</li>
+      <li>Bids, budgets, placements and campaign state</li>
+      <li>Advertising performance reports, including impressions, clicks, cost, attributed sales, ACOS/ROAS and customer search terms</li>
+    </ul>
+
+    <h3>Through Login with Amazon</h3>
+    <ul>
+      <li>OAuth access and refresh tokens issued to our application</li>
+      <li>The advertising profile identifier that scopes API requests to our ad account</li>
+    </ul>
+
+    <p>We do <strong>not</strong> access buyer names, shipping addresses, payment instrument details, or any personally identifiable information about Amazon customers. Aggregated, de-identified sales metrics returned by the APIs are used only in aggregate form.</p>
+
+    <h2><span class="n">4.</span>How we use the information</h2>
+    <ul>
+      <li>Operating, monitoring and optimising our own advertising campaigns</li>
+      <li>Reconciling advertising spend against sales and margin</li>
+      <li>Producing internal performance reports, forecasts and inventory plans</li>
+      <li>Detecting errors, anomalies and policy issues in our own account</li>
+    </ul>
+    <p>We do not use Amazon data to build profiles of Amazon customers, to target individuals outside Amazon's advertising systems, or to train, fine-tune or improve machine-learning models that are made available to third parties. Where an AI assistant is used for internal analysis, it processes data solely on our behalf and under our instructions.</p>
+
+    <h2><span class="n">5.</span>Consent and authorization</h2>
+    <p>We access Amazon data only after the account owner has granted explicit authorization through Amazon's OAuth consent screen, and only within the scopes granted. The authorizing account must hold the relevant seller and advertising permissions. Authorization can be revoked at any time from the Amazon account's security settings; once revoked, our access tokens stop working and we cease all API calls.</p>
+
+    <h2><span class="n">6.</span>Storage and security</h2>
+    <table>
+      <tr><th>Control</th><th>Measure</th></tr>
+      <tr><td>Credential storage</td><td>LWA client secret and refresh token are stored only on access-controlled devices, in files restricted by operating-system permissions and protected by full-disk encryption. Credentials are never embedded in source code or shared repositories.</td></tr>
+      <tr><td>Transmission</td><td>All API traffic uses TLS to Amazon-owned endpoints. No Amazon data is routed through intermediary third-party servers.</td></tr>
+      <tr><td>Access</td><td>Limited to the account owner and authorized personnel on a need-to-know basis.</td></tr>
+      <tr><td>Minimisation</td><td>We request the narrowest scopes and shortest date ranges needed for each task.</td></tr>
+    </table>
+
+    <h2><span class="n">7.</span>Sharing and disclosure</h2>
+    <p>We do not sell, rent, trade or otherwise disclose Amazon data to third parties. Limited disclosure may occur only:</p>
+    <ul>
+      <li>to service providers strictly necessary to operate the Integration, bound by confidentiality obligations and permitted to use the data only on our instructions;</li>
+      <li>where required by applicable law, regulation or valid legal process;</li>
+      <li>with the account owner's explicit consent.</li>
+    </ul>
+    <p>We do not use Amazon data for advertising to third parties, and we do not combine it with data purchased from data brokers.</p>
+
+    <h2><span class="n">8.</span>Retention and deletion</h2>
+    <p>API-derived data is retained only as long as needed for the purposes described above — typically up to 24 months for trend and year-over-year analysis. Credentials are deleted immediately when they are no longer needed or when authorization is revoked. On request, we will delete all stored Amazon data within 30 days, except where retention is required by law.</p>
+
+    <h2><span class="n">9.</span>Your rights</h2>
+    <p>The account owner may request access to, correction of, or deletion of stored data, and may withdraw consent at any time. Requests should be sent to <a data-cfg="email" href="mailto:privacy@example.com">privacy@example.com</a>. We respond within 30 days.</p>
+
+    <h2><span class="n">10.</span>Cookies and logging</h2>
+    <p>This page sets no cookies and uses no analytics or tracking scripts. The Integration itself runs locally and keeps basic technical logs (timestamps, endpoint, HTTP status, error codes) for troubleshooting. These logs contain no buyer personal data and are rotated regularly.</p>
+
+    <h2><span class="n">11.</span>Compliance</h2>
+    <p>Our use of Amazon data is governed by, and complies with, the Amazon Services API Developer Agreement, the Amazon Ads API Acceptable Use Policy and Data Protection Policy, and applicable data protection laws. Where these terms conflict with this policy, the stricter requirement applies.</p>
+
+    <h2><span class="n">12.</span>Changes to this policy</h2>
+    <p>We may update this policy to reflect changes in our integration or in applicable requirements. The revised version will be posted on this page with a new effective date. Continued use of the Integration after an update constitutes acceptance of the revised policy.</p>
+
+    <h2><span class="n">13.</span>Contact</h2>
+    <p>Questions about this policy or about how we handle Amazon data:</p>
+    <p><span data-cfg="company">Your Company Name</span><br>
+    Email: <a data-cfg="email" href="mailto:privacy@example.com">privacy@example.com</a></p>
+
+    <footer>
+      <p><span data-cfg="company">Your Company Name</span> · Privacy Policy for the Amazon SP-API and Ads API Integration · Effective <span data-cfg="effective">2026-11-30</span></p>
+    </footer>
+  </div>
+
+  <!-- ===================== 中文 ===================== -->
+  <div id="lang-zh" hidden>
+
+    <div class="note">
+      <p><strong>摘要。</strong>本集成由 <span data-cfg="company">Your Company Name</span> 使用，仅用于访问<em>本公司自有</em>的亚马逊卖家账户与广告账户。它不是对外提供的应用或服务，不访问其他卖家的数据，也不出售或共享亚马逊数据。</p>
+    </div>
+
+    <h2><span class="n">1.</span>我们是谁</h2>
+    <p>本隐私政策说明 <span data-cfg="company">Your Company Name</span>（以下简称"我们"）如何收集、使用、存储和保护通过亚马逊销售伙伴 API（SP-API）与亚马逊广告 API（Ads API，以下合称"本集成"）获取的信息。</p>
+    <p>本集成通过名为 <code data-cfg="app">amazon-ads-mcp</code> 的 Login with Amazon（LWA）应用运行，仅用于本公司自身的亚马逊业务运营。</p>
+
+    <h2><span class="n">2.</span>适用范围与用途</h2>
+    <p>本集成是内部工具，不对外分发、不授权、不转售，也不向任何第三方提供；我们不为其他卖家或广告主提供代运营服务。仅授权本公司拥有或实际控制的账户。</p>
+
+    <h2><span class="n">3.</span>我们访问的信息</h2>
+    <p>我们仅访问运营和分析自有亚马逊业务所必需的数据。根据账户所有者授予的 API 权限范围，可能包括：</p>
+
+    <h3>通过 Selling Partner API（SP-API）</h3>
+    <ul>
+      <li>订单、发货与退货记录</li>
+      <li>库存水平、入库货件与 FBA 库存数据</li>
+      <li>商品 Listing、目录属性与价格</li>
+      <li>结算、费用与赔偿报告</li>
+    </ul>
+
+    <h3>通过 Amazon Ads API</h3>
+    <ul>
+      <li>广告活动、广告组、关键词与商品投放配置</li>
+      <li>竞价、预算、广告位与活动状态</li>
+      <li>广告效果报表，包括曝光、点击、花费、归因销售额、ACOS/ROAS 及买家搜索词</li>
+    </ul>
+
+    <h3>通过 Login with Amazon</h3>
+    <ul>
+      <li>签发给本应用的 OAuth 访问令牌与刷新令牌</li>
+      <li>用于限定 API 请求作用域的广告账户 profile 标识</li>
+    </ul>
+
+    <p>我们<strong>不</strong>访问买家姓名、收货地址、支付工具信息，也不访问任何亚马逊消费者的个人身份信息。API 返回的销售指标仅以汇总、去标识化的形式使用。</p>
+
+    <h2><span class="n">4.</span>信息的使用方式</h2>
+    <ul>
+      <li>运营、监控与优化本公司自有广告活动</li>
+      <li>将广告花费与销售额、毛利进行对账</li>
+      <li>生成内部效果报表、预测与库存计划</li>
+      <li>发现自有账户中的错误、异常与合规问题</li>
+    </ul>
+    <p>我们不会利用亚马逊数据构建消费者画像，不在亚马逊广告体系之外定向个人，也不将其用于训练、微调或改进向第三方提供的机器学习模型。若使用 AI 助手进行内部分析，该助手仅代表我们、按我们的指示处理数据。</p>
+
+    <h2><span class="n">5.</span>同意与授权</h2>
+    <p>我们仅在账户所有者通过亚马逊 OAuth 授权页面明确同意后访问数据，且严格限于所授予的权限范围。授权账户须具备相应的卖家与广告权限。账户所有者可随时在亚马逊账户安全设置中撤销授权；撤销后我们的访问令牌立即失效，并停止一切 API 调用。</p>
+
+    <h2><span class="n">6.</span>存储与安全</h2>
+    <table>
+      <tr><th>环节</th><th>措施</th></tr>
+      <tr><td>凭证存储</td><td>LWA Client Secret 与刷新令牌仅存放于受控设备，文件权限受操作系统限制并由全盘加密保护；不写入源代码，不提交至共享仓库。</td></tr>
+      <tr><td>传输</td><td>所有 API 流量通过 TLS 直连亚马逊自有端点，亚马逊数据不经过任何第三方中转服务器。</td></tr>
+      <tr><td>访问控制</td><td>仅限账户所有者及按最小必要原则授权的人员访问。</td></tr>
+      <tr><td>数据最小化</td><td>按任务所需申请最小权限范围与最短日期区间。</td></tr>
+    </table>
+
+    <h2><span class="n">7.</span>共享与披露</h2>
+    <p>我们不出售、出租、交易或以其他方式向第三方披露亚马逊数据。仅在以下有限情形下可能披露：</p>
+    <ul>
+      <li>为运行本集成所必需的服务商，且受保密义务约束、仅可按我们的指示使用数据；</li>
+      <li>依据适用法律、法规或有效法律程序的要求；</li>
+      <li>经账户所有者明确同意。</li>
+    </ul>
+    <p>我们不会将亚马逊数据用于向第三方投放广告，也不会与从数据中间商购买的数据进行合并。</p>
+
+    <h2><span class="n">8.</span>保留与删除</h2>
+    <p>API 衍生数据仅在实现上述目的所需期间内保留，通常不超过 24 个月（用于趋势与同比分析）。凭证在不再需要或授权被撤销时立即删除。经请求，我们将在 30 日内删除全部已存储的亚马逊数据，法律另有强制保留要求的除外。</p>
+
+    <h2><span class="n">9.</span>您的权利</h2>
+    <p>账户所有者可随时请求查阅、更正或删除已存储的数据，并可撤回同意。请求请发送至 <a data-cfg="email" href="mailto:privacy@example.com">privacy@example.com</a>，我们将在 30 日内答复。</p>
+
+    <h2><span class="n">10.</span>Cookie 与日志</h2>
+    <p>本页面不使用 Cookie，不加载任何统计或追踪脚本。本集成在本地运行，仅保留用于排障的基础技术日志（时间戳、接口地址、HTTP 状态码、错误码），日志不含买家个人信息，并定期轮转清理。</p>
+
+    <h2><span class="n">11.</span>合规声明</h2>
+    <p>我们对亚马逊数据的使用受《亚马逊服务 API 开发者协议》、亚马逊广告 API 可接受使用政策与数据保护政策以及适用的数据保护法律约束，并与之保持一致。如上述条款与本政策存在冲突，以更严格的要求为准。</p>
+
+    <h2><span class="n">12.</span>政策更新</h2>
+    <p>我们可能因集成变更或合规要求更新本政策，修订版本将在本页面发布并标注新的生效日期。更新后继续使用本集成即视为接受修订后的政策。</p>
+
+    <h2><span class="n">13.</span>联系方式</h2>
+    <p>如对本政策或亚马逊数据处理方式有疑问：</p>
+    <p><span data-cfg="company">Your Company Name</span><br>
+    邮箱：<a data-cfg="email" href="mailto:privacy@example.com">privacy@example.com</a></p>
+
+    <footer>
+      <p><span data-cfg="company">Your Company Name</span> · 亚马逊 SP-API 与 Ads API 集成隐私政策 · 生效日期 <span data-cfg="effective">2026-11-30</span></p>
+    </footer>
+  </div>
+
+</div>
+
+<script>
+  var ORG = {
+    company: "Your Company Name",
+    email: "privacy@example.com",
+    app: "amazon-ads-mcp",
+    effective: "2026-11-30"
+  };
+
+  document.querySelectorAll("[data-cfg]").forEach(function (el) {
+    var v = ORG[el.getAttribute("data-cfg")];
+    if (!v) return;
+    if (el.tagName === "A") {
+      el.textContent = v;
+      el.href = "mailto:" + v;
+    } else {
+      el.textContent = v;
+    }
+  });
+
+  var en = document.getElementById("lang-en");
+  var zh = document.getElementById("lang-zh");
+  var btnEn = document.getElementById("btn-en");
+  var btnZh = document.getElementById("btn-zh");
+
+  function show(lang) {
+    var isEn = lang === "en";
+    en.hidden = !isEn;
+    zh.hidden = isEn;
+    btnEn.setAttribute("aria-pressed", String(isEn));
+    btnZh.setAttribute("aria-pressed", String(!isEn));
+    document.documentElement.lang = isEn ? "en" : "zh-CN";
+    document.title = isEn
+      ? "Privacy Policy — Amazon SP-API & Ads API Integration"
+      : "隐私政策 — 亚马逊 SP-API 与 Ads API 集成";
+    window.scrollTo(0, 0);
+  }
+
+  btnEn.addEventListener("click", function () { show("en"); });
+  btnZh.addEventListener("click", function () { show("zh"); });
+
+  if ((navigator.language || "").toLowerCase().indexOf("zh") === 0) show("zh");
+</script>
+</body>
+</html>
